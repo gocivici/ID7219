@@ -1,7 +1,7 @@
 ---
 title:  TähisTallinn (“Starry Tallinn”)
 layout: default
-parent: Team 2025
+parent: Team 2026
 grand_parent: Student Projects
 ---
 
